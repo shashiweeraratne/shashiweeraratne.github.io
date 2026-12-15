@@ -1,0 +1,82 @@
+
+---
+title: "Problem 1 — Uniform Limit of Continuous Functions"
+author: "Shashi Udara Weeraratne"
+toc: true
+---
+
+[Return to Real Analysis](index.qmd)
+
+## Problem Statement
+
+Let $(f_n)$ be a sequence of continuous real-valued
+functions on $[a,b]$. Suppose that $f_n$ converges
+uniformly to a function $f$ on $[a,b]$.
+
+Prove that $f$ is continuous on $[a,b]$.
+
+## Preliminary Result
+
+By the definition of uniform convergence, for every
+$\varepsilon > 0$, there exists $N \in \mathbb{N}$
+such that
+
+$$
+|f_n(x)-f(x)| < \varepsilon
+$$
+
+for every $n \geq N$ and every $x \in [a,b]$.
+
+## Solution
+
+::: {.callout-note collapse="true"}
+## Show Detailed Solution
+
+Fix $x_0 \in [a,b]$ and let $\varepsilon > 0$.
+
+Since $f_n$ converges uniformly to $f$, there exists
+$N \in \mathbb{N}$ such that
+
+$$
+|f_N(x)-f(x)| < \frac{\varepsilon}{3}
+$$
+
+for every $x \in [a,b]$.
+
+Since $f_N$ is continuous at $x_0$, there exists
+$\delta > 0$ such that
+
+$$
+|f_N(x)-f_N(x_0)| < \frac{\varepsilon}{3}
+$$
+
+whenever $x \in [a,b]$ and $|x-x_0|<\delta$.
+
+Therefore, by the triangle inequality,
+
+$$
+\begin{aligned}
+|f(x)-f(x_0)|
+&\leq |f(x)-f_N(x)|\\
+&\quad + |f_N(x)-f_N(x_0)|\\
+&\quad + |f_N(x_0)-f(x_0)|\\
+&< \frac{\varepsilon}{3}
+ + \frac{\varepsilon}{3}
+ + \frac{\varepsilon}{3}\\
+&= \varepsilon.
+\end{aligned}
+$$
+
+Hence $f$ is continuous at $x_0$.
+
+Since $x_0$ was arbitrary, $f$ is continuous
+on $[a,b]$. $\square$
+
+:::
+
+## Mathematical Concepts Used
+
+- Uniform convergence
+- Continuity
+- Triangle inequality
+- Epsilon-delta arguments
