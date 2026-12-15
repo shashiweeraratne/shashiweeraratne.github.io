@@ -1,106 +1,98 @@
+
 ---
-# ===============================
-# HOME PAGE (index.qmd)
-# This is the first page people see. Edit the lines marked FIXME.
-#
-# ABOUT COMMENTS
-# Comments are notes for you. They never show on your website.
-# This file has two parts, and each part writes comments differently:
-#
-#   PART 1: the settings, between the two --- lines (where you are now)
-#           A comment starts with #
-#
-#   PART 2: the page text, below the second ---
-#           A comment is wrapped like this: <!-- your comment -->
-#           (In Part 2, a line starting with # becomes a heading.)
-# ===============================
-title: "Your Name"                 # FIXME
-subtitle: "PhD/MS Student, Your Department, University of Florida" # FIXME
-
-# ---- YOUR PHOTO ---
-# 1. On GitHub, open the "images" folder.
-# 2. Click "Add file" > "Upload files" and drag in your photo.
-#    Tip: a square photo (e.g. 500 x 500 pixels) looks best.
-# 3. Change the line below to match your file name EXACTLY,
-#    including capital letters and the ending (.jpg, .png).
-#    Example: images/jane-doe.jpg
-image: images/profile.svg                              # FIXME
-
-about:
-  template: jolla      # Layout. Other options: trestles, solana, marquee, broadside https://quarto.org/docs/websites/website-about.html
-  image-shape: round   # Other options: rounded, rectangle
-  image-alt: type your alt text
-  links:               # Buttons under your photo. Delete any you don't use.
-    - icon: github
-      text: GitHub
-      href: https://github.com/YOUR-USERNAME          # FIXME
-    - icon: linkedin                                  
-      text: LinkedIn
-      href: https://www.linkedin.com/in/YOUR-NAME    # FIXME 
-    - icon: envelope
-      text: Email
-      href: mailto:you@ufl.edu                         # FIXME
+title: "Shashi Udara Weeraratne"
+toc: false
+page-layout: full
 ---
 
-<!-- You are now in PART 2: the page text. Comments look like this one. -->
-
-<!--
-  ABOUT YOU (everything below this box shows on your page)
-
-  Write 2 to 4 short sentences: what you study, why it matters,
-  what methods you use, and what you did before graduate school.
-
-  Not sure how to describe yourself? These can help:
-  - Building a brand as a scientist (Stephanie Hicks):
-    https://stephaniehicks.com/blog/building-a-brand-as-a-scientist
-  - Personal branding for scientists, foundations first (The Science Talk):
-    https://thesciencetalk.com/news/blog-perspectives/personal-branding-for-scientists-foundations-before-content/
-  - Get an ORCID iD so your work is linked to you: https://orcid.org
--->
-
-::: {.callout-warning}
-## FIXME: This site is still the template
-Replace the placeholder text on each page, then delete this box (everything from `::: {.callout-warning}` to the closing `:::`).
+::: {.academic-subtitle}
+Ph.D. Student in Mathematics
 :::
 
-<!--
-  FORMATTING CHEAT SHEET
-  The text below already uses each of these. Look at how it is
-  written here, then compare it to how it looks on your live site.
+::: {.academic-affiliation}
+Department of Mathematical Sciences  
+University of Memphis  
+Memphis, Tennessee, USA
+:::
 
-  **bold text**              -> bold
-  *italic text*              -> italic
-  [link text](https://...)   -> a clickable link
-  ## Heading                 -> a section heading (more # = smaller)
-  - item                     -> a bullet point
-  A blank line               -> starts a new paragraph
+## Welcome
 
-  More: https://quarto.org/docs/authoring/markdown-basics.html
--->
+Welcome to my personal academic website.
 
-Hi! I'm a **[PhD/MS] student** in the [Your Department](https://www.ufl.edu) at the University of Florida. I study **[your topic]**, and I'm interested in *[one big question you want to answer]*.
+I am a Ph.D. student in Mathematics at the University of Memphis, with research interests in control theory for partial differential equations, nonlinear evolution equations, nonlinear wave phenomena, and functional analysis.
 
-I use [your methods or tools, e.g. field surveys, R, GIS] to [what you do with them].
+Alongside my research, I am deeply interested in mathematics education. My teaching experience includes university-level mathematics instruction, advanced-level mathematics education in Sri Lanka, and the development of online mathematics learning resources.
 
-Before grad school, I [one line about where you came from].
+This website serves as a platform for sharing my academic work, mathematical research, qualifying examination solutions, teaching materials, and video lectures.
 
-## Find my work
+::: {.academic-grid}
 
-- [Google Scholar](https://scholar.google.com) <!-- FIXME: your profile link, or delete -->
-- [ORCID](https://orcid.org) <!-- FIXME: your ORCID link, or delete -->
+::: {.academic-card}
 
-<!--
-  ORGANIZING YOUR WEBSITE
+### Research
 
-  Keep this home page short: who you are, what you study, and
-  how to reach you. Visitors decide in a few seconds whether to
-  keep reading, so put your most important line first.
+Explore my research interests in partial differential equations, control theory, nonlinear waves, and mathematical analysis.
 
-  Each page has one job:
-  - Home (this page): a quick introduction
-  - Research: your projects, publications, and presentations
-  - CV: your full education and experience
+[Explore Research](research.qmd)
 
-  Want another page (Teaching, Outreach, Blog)? See the
-  instructions at the top of _quarto.yml.
--->
+:::
+
+::: {.academic-card}
+
+### Qualifying Examinations
+
+Graduate-level mathematics problems, detailed proofs, and independently prepared solutions in Real Analysis and Abstract Algebra.
+
+[Explore Examination Archive](qualifying-exams.qmd)
+
+:::
+
+::: {.academic-card}
+
+### Teaching
+
+Learn about my teaching experience, mathematics courses, educational philosophy, and learning resources.
+
+[Explore Teaching](teaching.qmd)
+
+:::
+
+::: {.academic-card}
+
+### Video Lectures
+
+Access my mathematics lecture collection and online educational resources.
+
+[Explore Video Lectures](lectures.qmd)
+
+:::
+
+:::
+
+## Research Interests
+
+- Control theory for partial differential equations
+- Controllability and observability
+- Nonlinear evolution equations
+- Nonlinear dispersive wave equations
+- Functional analysis and semigroup theory
+- Numerical methods for differential equations
+
+## Academic Background
+
+| Qualification | Institution | Year |
+|---|---|---|
+| Ph.D. in Mathematics | University of Memphis | 2024 – Present |
+| M.S. in Mathematics | University of Memphis | 2026 |
+
+[Learn More About Me](about.qmd)
+
+## Academic Resources
+
+This website is an ongoing academic project. New mathematical problems, detailed solutions, lecture notes, and research materials will be added progressively.
+
+## Professional Links
+
+- [Curriculum Vitae](cv.qmd)
+- [GitHub Profile](https://github.com/shashiweeraratne)
+- [Contact Information](contact.qmd)
