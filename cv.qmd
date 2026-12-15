@@ -1,56 +1,66 @@
----
-# ===============================
-# CV PAGE (cv.qmd)
-# Shows your CV and lets people download it.
-#
-# ABOUT COMMENTS
-# Comments are notes for you. They never show on your website.
-#   PART 1: the settings, between the two --- lines (where you are now)
-#           A comment starts with #
-#   PART 2: the page text, below the second ---
-#           A comment is wrapped like this: <!-- your comment -->
-# ===============================
 
-# ---- PAGE TITLE ----
-# Change it to anything, e.g. "CV", "Resume", "Experience".
-# The menu label is separate: edit it in _quarto.yml.
+---
 title: "Curriculum Vitae"
-
-# This line makes sure your PDF gets published with your site.
-# Leave it as is.
-resources:
-  - cv.pdf
+toc: true
 ---
 
-<!-- You are now in PART 2: the page text. Comments look like this one. -->
+## Shashi Udara Weeraratne
 
-<!--
-  ADD YOUR CV
-  Right now this page shows a placeholder PDF.
-  1. Save your CV as a PDF and name it exactly: cv.pdf
-  2. On GitHub, go to the main page of your repository
-     (NOT the images folder).
-  3. Click "Add file" > "Upload files" and drag in cv.pdf.
-     It replaces the placeholder automatically.
-  4. Commit. Your new CV shows up in 1 to 2 minutes.
+Ph.D. Student in Mathematics
 
-  Updating your CV later? Repeat the same steps.
--->
+Department of Mathematical Sciences
 
-[Download my CV (PDF)](cv.pdf){.btn .btn-primary}
+University of Memphis, USA
 
-<!--
-  This shows your CV right on the page.
-  height: how tall the viewer is. Try 800px or 1200px.
-  DON'T WANT IT SHOWN ON THE PAGE? Delete the line below
-  and keep only the download button.
--->
+## Education
 
-<embed src="cv.pdf" type="application/pdf" width="100%" height="1000px">
+### Ph.D. in Mathematics
 
-<!--
-  PREFER TO WRITE YOUR CV HERE INSTEAD?
-  Delete the button and viewer above, then write it in Markdown, e.g.
-  ## Education
-  **PhD, Field** | University of Florida | 20XX to present
--->
+University of Memphis, USA.
+
+2024 – Present.
+
+### Master of Science in Mathematics
+
+University of Memphis, USA.
+
+2026.
+
+## Research Interests
+
+- Partial differential equations
+- Control theory
+- Nonlinear evolution equations
+- Nonlinear wave phenomena
+- Functional analysis
+- Numerical analysis
+
+## Academic Achievements
+
+- Ph.D. Qualifying Examination in Real Analysis — Ph.D. Pass, 2026.
+- Ph.D. Qualifying Examination in Algebra — Ph.D. Pass, 2026.
+
+## Teaching Experience
+
+### University of Memphis
+
+Graduate Teaching Assistant and Mathematics Instructor.
+
+Instructor of Record for MATH 1710 — College Algebra, Fall 2026.
+
+### Sri Lanka
+
+University-level mathematics tutoring and more than ten years of high school mathematics teaching experience.
+
+## Technical Skills
+
+- LaTeX
+- Python
+- MATLAB
+- Mathematical modeling
+- Scientific computing
+- Numerical methods
+
+## Downloadable Curriculum Vitae
+
+A complete downloadable academic CV will be provided here after the document is finalized.
