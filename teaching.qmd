@@ -1,0 +1,57 @@
+
+---
+title: "Teaching"
+toc: true
+---
+
+## Teaching Philosophy
+
+My approach to teaching mathematics emphasizes conceptual understanding, mathematical reasoning, rigorous explanations, and systematic problem solving.
+
+I believe that mathematics becomes more accessible when abstract concepts are introduced through carefully selected examples and developed gradually toward formal mathematical arguments.
+
+## University Teaching
+
+### University of Memphis
+
+Graduate Teaching Assistant and Mathematics Instructor.
+
+#### Fall 2026
+
+**MATH 1710 — College Algebra**
+
+Instructor of Record.
+
+Course materials will include selected lecture notes, practice problems, study guides, and independently developed educational resources.
+
+## Previous Teaching Experience
+
+### University-Level Teaching and Tutoring
+
+- University of Colombo, Sri Lanka.
+- University of Moratuwa, Sri Lanka.
+
+### High School Mathematics
+
+More than ten years of mathematics teaching experience in Sri Lanka, particularly in advanced-level mathematics education.
+
+## Online Mathematics Education
+
+I have developed an extensive collection of mathematics video lectures and educational resources to support students in their mathematical studies.
+
+Visit my [Video Lectures](lectures.qmd) page for more information.
+
+## Teaching Resources
+
+Educational materials will be organized into the following categories:
+
+- College Algebra
+- Precalculus
+- Calculus
+- Linear Algebra
+- Differential Equations
+- Real Analysis
+- Abstract Algebra
+- Advanced-Level Mathematics
+
+Additional resources will be added regularly.
