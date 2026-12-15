@@ -1,0 +1,51 @@
+
+---
+title: "Mathematics Video Lectures"
+toc: true
+---
+
+## Welcome to My Mathematics Lecture Library
+
+This page provides access to mathematics video lectures and educational resources developed to support students at different academic levels.
+
+## YouTube Channel
+
+My YouTube channel contains an extensive collection of mathematics lectures and problem-solving sessions.
+
+The channel link and selected playlists will be added here.
+
+## Graduate Mathematics
+
+### Real Analysis
+
+Lecture videos will be added.
+
+### Abstract Algebra
+
+Lecture videos will be added.
+
+### Functional Analysis
+
+Lecture videos will be added.
+
+### Partial Differential Equations
+
+Lecture videos will be added.
+
+## Undergraduate Mathematics
+
+### College Algebra
+
+### Calculus
+
+### Linear Algebra
+
+### Differential Equations
+
+## Advanced-Level Mathematics
+
+Selected mathematics lectures for Sri Lankan Advanced-Level students will be organized here.
+
+## Lecture Notes
+
+Downloadable lecture notes and supplementary mathematical materials will be provided where available.
