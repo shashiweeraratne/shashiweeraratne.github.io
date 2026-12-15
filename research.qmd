@@ -1,85 +1,71 @@
----
-# ===============================
-# RESEARCH PAGE (research.qmd)
-# A short introduction to your research. Edit the lines marked FIXME.
-#
-# ABOUT COMMENTS
-# Comments are notes for you. They never show on your website.
-#   PART 1: the settings, between the two --- lines (where you are now)
-#           A comment starts with #
-#   PART 2: the page text, below the second ---
-#           A comment is wrapped like this: <!-- your comment -->
-# ===============================
 
-# ---- PAGE TITLE ----
-# The big heading at the top of this page. Change it to anything,
-# e.g. "My Research", "What I Study", "Projects".
-# Tip: this doesn't change the menu label. To change that too,
-# edit the "text:" line for this page in _quarto.yml.
+---
 title: "Research"
+toc: true
 ---
 
+## Research Overview
 
-<!-- You are now in PART 2: the page text. Comments look like this one. -->
+My research interests lie primarily in the analysis and control of partial differential equations, with particular emphasis on nonlinear evolution equations and mathematical models describing wave phenomena.
 
-<!--
-  YOUR RESEARCH IN A FEW SENTENCES
-  Write for someone outside your field, like a friend or a new lab mate.
-  Answer one or more of these:
-  - What question are you trying to answer?
-  - Why does it matter, and to whom?
-  - How did you get interested in it?
-  Short is better: 1 or 2 paragraphs is plenty.
--->
+I am interested in developing a rigorous mathematical understanding of the existence, uniqueness, regularity, controllability, observability, and stabilization of solutions to differential equations.
 
-[Write a few sentences about what you study and why it matters to you.]
+## Research Interests
 
-[Optional: a second paragraph about how you got here, or where you want to take this work.]
+### Control Theory for Partial Differential Equations
 
-<!--
-  ADD A PICTURE (optional)
-  A photo from the field, the lab, or a figure from your work.
-  Right now this shows a placeholder image.
+- Exact and approximate controllability
+- Observability inequalities
+- Stabilization of evolution equations
+- Boundary and distributed control
+- Infinite-dimensional dynamical systems
 
-  TO USE YOUR OWN:
-  1. On GitHub, open the "images" folder.
-  2. Click "Add file" > "Upload files" and drag in your picture.
-  3. In the line below, change images/placeholder.svg to your
-     file name EXACTLY (e.g. images/field-site.jpg).
+### Nonlinear Wave Phenomena
 
-  WHAT EACH PART DOES:
-  [ ]          the caption shown under the picture (this helps people who use screen readers.)
-  ( )          the picture's file name
-  fig-alt      a description for people using screen readers
-  width        how big it is: try 40%, 60%, 100%
-  fig-align    where it sits: left, center, or right
+I am interested in mathematical models describing nonlinear dispersive waves, including the following equations.
 
-  DON'T WANT A PICTURE? Delete the line below.
-  More picture options: https://quarto.org/docs/authoring/figures.html
--->
+#### Korteweg–de Vries Equation
 
-![Caption: where or what this is](images/placeholder.svg){fig-alt="Describe the picture here" width="60%" fig-align="center"}
+$$
+u_t + u u_x + u_{xxx} = 0.
+$$
 
-## Find my work
+#### Benjamin–Bona–Mahony Equation
 
-<!--
-  Link to the places where your work lives. Delete any you don't use.
-  Don't have these yet? They're free and take a few minutes:
-  - ORCID: a permanent ID that links all your work to you, even if
-    your name changes. Get one: https://orcid.org/register
-  - Google Scholar profile: https://scholar.google.com/citations
-  To make a link: [text people see](https://the-web-address)
--->
+$$
+u_t + u_x + u u_x - u_{xxt} = 0.
+$$
 
-- [ORCID](https://orcid.org/0000-0000-0000-0000) <!-- FIXME -->
-- [Google Scholar](https://scholar.google.com) <!-- FIXME -->
-- [GitHub](https://github.com/YOUR-USERNAME) <!-- FIXME: your code -->
+#### Regularized Boussinesq-Type Equations
 
-<!--
-  WANT TO ADD MORE LATER?
-  As your work grows, you can add sections like these:
-  ## Projects
-  ## Publications
-  ## Presentations
-  Each one starts with ## and a name.
--->
+Research interests include well-posedness, energy estimates, and the mathematical analysis of nonlinear wave propagation.
+
+### Functional Analysis
+
+- Banach and Hilbert spaces
+- Linear and nonlinear operators
+- Semigroup theory
+- Sobolev spaces
+- Variational methods
+
+### Numerical Analysis and Scientific Computing
+
+My previous research experience includes the application of radial basis function methods to mathematical models of groundwater flow.
+
+Additional interests include numerical methods for partial differential equations and scientific computing.
+
+## Research Projects
+
+Descriptions of ongoing research projects will be added as the work develops.
+
+## Publications and Preprints
+
+Research publications and authorized preprints will be listed here when available.
+
+## Conference Presentations
+
+Conference posters, abstracts, and presentation materials will be added where appropriate.
+
+## Research Notes
+
+Selected mathematical notes, theoretical explanations, and computational examples will be made available progressively.
