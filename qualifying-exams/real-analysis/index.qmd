@@ -1,0 +1,35 @@
+
+---
+title: "Real Analysis Qualifying Examinations"
+toc: true
+---
+
+[Return to Qualifying Examinations](../../qualifying-exams.qmd)
+
+## Examination Archive
+
+This collection contains independently prepared solutions to graduate-level Real Analysis problems.
+
+Examination sets and detailed solutions will be added progressively.
+
+## Topic-Based Problems
+
+### Sequences and Series
+
+Problems and solutions will be added.
+
+### Continuity
+
+Problems and solutions will be added.
+
+### Uniform Convergence
+
+- [Problem 1 — Uniform Limit of Continuous Functions](problem-001.qmd)
+
+### Integration and Measure Theory
+
+Problems and solutions will be added.
+
+## Downloadable Materials
+
+Complete PDF solution sets will be available as the collection develops.
