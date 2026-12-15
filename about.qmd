@@ -1,0 +1,48 @@
+
+---
+title: "About Me"
+toc: true
+---
+
+## Biography
+
+I am Shashi Udara Weeraratne, a Ph.D. student in Mathematics in the Department of Mathematical Sciences at the University of Memphis, Tennessee, USA.
+
+My academic interests include partial differential equations, control theory, nonlinear evolution equations, functional analysis, and applied mathematics.
+
+In addition to my research interests, I am passionate about mathematics education and developing accessible learning resources for undergraduate and graduate students.
+
+## Academic Qualifications
+
+### Ph.D. in Mathematics
+
+**University of Memphis, USA**
+
+2024 – Present
+
+Research interests: Control theory for partial differential equations and nonlinear evolution equations.
+
+### Master of Science in Mathematics
+
+**University of Memphis, USA**
+
+Completed in 2026.
+
+## Academic Achievements
+
+- Ph.D. Qualifying Examination in Real Analysis — Ph.D. Pass, 2026.
+- Ph.D. Qualifying Examination in Algebra — Ph.D. Pass, 2026.
+
+## Teaching Background
+
+I have more than ten years of experience teaching mathematics at the high school level in Sri Lanka, together with university-level mathematics tutoring experience.
+
+My teaching experience includes undergraduate mathematics, advanced-level mathematics, mathematical problem solving, and online mathematics education.
+
+## Professional Interests
+
+- Mathematical research
+- Mathematics education
+- Mathematical problem solving
+- Scientific computing
+- Development of open educational resources
