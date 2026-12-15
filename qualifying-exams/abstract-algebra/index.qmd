@@ -1,0 +1,39 @@
+
+---
+title: "Abstract Algebra Qualifying Examinations"
+toc: true
+---
+
+[Return to Qualifying Examinations](../../qualifying-exams.qmd)
+
+## Examination Archive
+
+This collection contains independently prepared solutions to graduate-level Abstract Algebra problems.
+
+## Group Theory
+
+- Group homomorphisms
+- Normal subgroups
+- Quotient groups
+- Group actions
+- Sylow theorems
+
+## Ring Theory
+
+- Ideals
+- Quotient rings
+- Integral domains
+- Polynomial rings
+- Principal ideal domains
+- Unique factorization domains
+
+## Field Theory
+
+- Field extensions
+- Algebraic extensions
+- Splitting fields
+- Galois theory
+
+## Downloadable Materials
+
+Detailed solutions and complete examination sets will be added progressively.
